@@ -1,5 +1,5 @@
-const CACHE = 'agazat-alamn-v1';
-const PRECACHE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
+const CACHE = 'agazat-alamn-v2';
+const PRECACHE = ['./', './index.html', './manifest.webmanifest', './4-icon-192.png', './5-icon-512.png', './6-icon-maskable-512.png'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(PRECACHE)).then(() => self.skipWaiting()));
